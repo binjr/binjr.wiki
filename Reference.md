@@ -1,11 +1,21 @@
 # Table of content
-* [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
-  * [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
-  * [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
-  * [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)
-     * [Adding series a new worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-a-new-worksheet)
-     * [Adding series to the current worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-the-current-worksheet)
-  * [Working with time-series](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
+[Reference](https://github.com/fthevenet/binjr/wiki/Reference)
+* [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
+* [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
+* [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)
+ * [Adding series a new worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-a-new-worksheet)
+ * [Adding series to the current worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-the-current-worksheet)
+* [Working with time-series](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
+ * [Navigating the chart](https://github.com/fthevenet/binjr/wiki/Reference)
+	* [Scaling the Y axis](https://github.com/fthevenet/binjr/wiki/Reference)
+	* [Zooming the chart](https://github.com/fthevenet/binjr/wiki/Reference)
+	* [History](https://github.com/fthevenet/binjr/wiki/Reference)
+ * [Time-series order and appearance](https://github.com/fthevenet/binjr/wiki/Reference)
+	* [Selecting active series](https://github.com/fthevenet/binjr/wiki/Reference#selection-active-series)
+	* [Changing series order](https://github.com/fthevenet/binjr/wiki/Reference#changing-series-order)
+	* [Changing series color](https://github.com/fthevenet/binjr/wiki/Reference#changing-series-color)
+ * [Taking snapshots](https://github.com/fthevenet/binjr/wiki/Reference#taking-snapshots)
+* [Managing workspaces](https://github.com/fthevenet/binjr/wiki/Reference#managing-worksapces)
      
 # Expanding the menu bar
 
@@ -92,7 +102,8 @@ Adding series to the current worksheet
 # Working with time-series
 ## Editing the worksheet’s name
 Double-click on a worksheet’s tab to edit it name:
-![](http://www.binjr.eu/assets/images/)
+
+![](http://www.binjr.eu/assets/images/edit-worksheet-name.png)
 
 ## Navigating the chart
 ### Scaling the Y axis

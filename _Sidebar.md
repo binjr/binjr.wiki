@@ -1,4 +1,4 @@
-[Welcome to binjr's wiki](https://github.com/fthevenet/binjr/wiki/Home)
+[Home](https://github.com/fthevenet/binjr/wiki/Home)
 ***
 [Requirements](https://github.com/fthevenet/binjr/wiki/Requirements)
 

@@ -1,5 +1,5 @@
 References
-## Adding a source
+* [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
 
 ## Adding a worksheet
 

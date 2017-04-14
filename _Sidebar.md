@@ -1,6 +1,9 @@
-* Requirements
-* Supported sources
-* [References](https://github.com/fthevenet/binjr/wiki/Reference)
+[Welcome to binjr's wiki](https://github.com/fthevenet/binjr/wiki/Home)
+***
+[Requirements](https://github.com/fthevenet/binjr/wiki/)
+[Supported sources](https://github.com/fthevenet/binjr/wiki/)
+***
+[References](https://github.com/fthevenet/binjr/wiki/Reference)
   * [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
   * [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
   * [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)

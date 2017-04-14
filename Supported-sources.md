@@ -1,1 +1,1 @@
-* [JRDS](http://jrds.fr)
+For the time being, the only source with significant support is [JRDS, a monitoring application written in Java](http://jrds.fr), but the aim of the project is to quickly offer an API flexible enough to allow the rapid development of data adapters for any systems capable of exporting time series data.

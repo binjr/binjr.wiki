@@ -1,6 +1,6 @@
 # Table of content
 [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
-* [binjr's landing screen](https://github.com/fthevenet/binjr/wiki/Reference#binjr-s-landing-screen)
+* [Landing screen](https://github.com/fthevenet/binjr/wiki/Reference#landing-screen)
 * [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
 * [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
 * [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)
@@ -11,8 +11,9 @@
  * [Time-series order and appearance](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
  * [Taking snapshots](https://github.com/fthevenet/binjr/wiki/Reference#taking-snapshots)
 * [Managing workspaces](https://github.com/fthevenet/binjr/wiki/Reference#managing-worksapces)
+* Settings
      
-# binjr's landing screen
+# Landing screen
 The landing screen for binjr is composed of three main parts from left to right; the menu bar, which hosts icons for all of the main user interactions, the "source" pane where available time-series are displayed, and the "worksheet" pane where data representation and navigation takes place.
 
 ![](http://www.binjr.eu/assets/images/landing-page.png)
@@ -20,9 +21,9 @@ The landing screen for binjr is composed of three main parts from left to right;
 You can expand the menu bar by clicking the “menu” icon to reveal label for menu
 items.
 
-Click the icon again to hide the label and collapse the menu bar.
-
 ![](http://www.binjr.eu/assets/images/expand-menu.png)
+
+Click the icon again to hide the label and collapse the menu bar.
 
 # Adding a source
 

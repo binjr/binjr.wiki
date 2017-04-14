@@ -1,25 +1,23 @@
 # Table of content
 [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
+* [binjr's landing screen](https://github.com/fthevenet/binjr/wiki/Reference#binjr-s-landing-screen)
 * [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
 * [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
 * [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)
  * [Adding series a new worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-a-new-worksheet)
  * [Adding series to the current worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-the-current-worksheet)
 * [Working with time-series](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
- * [Navigating the chart](https://github.com/fthevenet/binjr/wiki/Reference)
-	* [Scaling the Y axis](https://github.com/fthevenet/binjr/wiki/Reference)
-	* [Zooming the chart](https://github.com/fthevenet/binjr/wiki/Reference)
-	* [History](https://github.com/fthevenet/binjr/wiki/Reference)
- * [Time-series order and appearance](https://github.com/fthevenet/binjr/wiki/Reference)
-	* [Selecting active series](https://github.com/fthevenet/binjr/wiki/Reference#selection-active-series)
-	* [Changing series order](https://github.com/fthevenet/binjr/wiki/Reference#changing-series-order)
-	* [Changing series color](https://github.com/fthevenet/binjr/wiki/Reference#changing-series-color)
+ * [Navigating the chart](https://github.com/fthevenet/binjr/wiki/Reference#navigating-the-chart)
+ * [Time-series order and appearance](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
  * [Taking snapshots](https://github.com/fthevenet/binjr/wiki/Reference#taking-snapshots)
 * [Managing workspaces](https://github.com/fthevenet/binjr/wiki/Reference#managing-worksapces)
      
-# Expanding the menu bar
+# binjr's landing screen
+The landing screen for binjr is composed of three main parts from left to right; the menu bar, which hosts icons for all of the main user interactions, the "source" pane where available time-series are displayed, and the "worksheet" pane where data representation and navigation takes place.
 
-Expand the menu bar by clicking the “menu” icon to reveal label for menu
+![](http://www.binjr.eu/assets/images/landing-page.png)
+
+You can expand the menu bar by clicking the “menu” icon to reveal label for menu
 items.
 
 Click the icon again to hide the label and collapse the menu bar.

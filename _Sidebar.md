@@ -1,6 +1,6 @@
 [Home](https://github.com/fthevenet/binjr/wiki/Home)
 ***
-[Requirements](https://github.com/fthevenet/binjr/wiki/Requirements)
+[Getting started](https://github.com/fthevenet/binjr/wiki/getting-started)
 
 [Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
 

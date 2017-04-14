@@ -1,37 +1,11 @@
-# Pre-requiste
 
-Java 8
+binjr is Java application, built on top of JavaFX, and requires a Java Runtime Environement version 1.8 with JavaFX version 8u40 or later.
 
-JavaFX 8.u40
+Using the latest available version of either Oracle's Hotspot or OpenJDK (with OpenJFX) is highly recommended, as JavaFX is still an area where bug fixes and performance improvements are routinely provided with each new version.
 
-Windows 7, 10
-Ubuntu 16.04 LTS
-MacOS X
+The latest release can be found [here](https://github.com/fthevenet/binjr/releases/latest) 
 
-# Supported sources
+You can either build it from source using Maven after cloning the repository, or download `binjr.jar`.
 
-[JRDS](http://jrds.fr)
-
-# Tutorial
-
-## Adding a source
-
-## Adding a worksheet
-
-## Adding series to a worksheet
-### Adding series a new worksheet
-### Adding series to the current worksheet
-
-## Working with time-series
-### Navigating the chart
-#### Scaling the Y axis
-#### Zooming the chart
-#### History
-### Time-series order and appearance
-#### Selecting active series
-#### Changing series order
-#### Changing series color
-## Taking snapshots
-
-# Managing workspaces
+All dependencies are shaded inside the executable jar, so in order to start the application simply run: `java -jar binj.jar` (or double-click the jar file if you're environment is configured to handle such an action).
 

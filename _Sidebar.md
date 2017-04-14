@@ -1,6 +1,7 @@
-References
-* [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
 
+References
+  [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
+  [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
 ## Adding a worksheet
 
 ## Adding series to a worksheet

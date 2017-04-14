@@ -101,6 +101,10 @@ Note that in this case, the properties of the new worksheet are pre-populated wi
 
 ![](http://www.binjr.eu/assets/images/new-worksheet-dialog.png)
 
+You can also add additional series to an existing worksheet, by selecting "Add to current worksheet" in the context menu:
+
+![](http://www.binjr.eu/assets/images/add-to-existing.png)
+
 # Working with time-series
 
 ## Navigating the chart

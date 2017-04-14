@@ -4,9 +4,6 @@
 * [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
 * [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)
 * [Working with time-series](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
-   * [Navigating the chart](https://github.com/fthevenet/binjr/wiki/Reference#navigating-the-chart)
-   * [Time-series order and appearance](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
-   * [Taking snapshots](https://github.com/fthevenet/binjr/wiki/Reference#taking-snapshots)
 * [Managing workspaces](https://github.com/fthevenet/binjr/wiki/Reference#managing-workspaces)
 * Settings
      
@@ -68,20 +65,20 @@ navigate to Worksheet and select New Worksheet (or press Ctrl+W):
 
 ![](http://www.binjr.eu/assets/images/new-worksheet.png)
 
-Similarly to sources, clicking on the backgound chart icon on an empty
+Similarly to sources, clicking on the background chart icon on an empty
 pane or on the “+” tab, will also invoke the new worksheet dialog.
 
 ![](http://www.binjr.eu/assets/images/new-worksheet-2.png)
 
 When creating a new worksheet, you’ll be prompted to specify:
--   A name for the woksheet.
+-   A name for the worksheet.
 -   The type of chart it will host, to choose from:
     -   An area chart
     -   A stacked area chart
 -   The label of the unit that the Y axis will represent
 -   The unit prefix to use for Y axis value, to choose from:
     -   Metric: values on the Y axis will be divided by factors of 1000
-        and use mertric prefix, such as Kilo, Mega, Giga, etc…
+        and use metric prefix, such as Kilo, Mega, Giga, etc…
     -   Binary: values on the Y axis will be divided by factors of 1024
         and use binary prefix, such as Kibi, Mebi, Gibi, etc…
 -   The time zone for the time (e.g. X) axis

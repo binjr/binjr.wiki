@@ -87,6 +87,11 @@ When creating a new worksheet, you’ll be prompted to specify:
 -   The time zone for the time (e.g. X) axis
 -   The initial time interval of the series
 
+## Editing the name of an existing worksheet
+
+Once a worksheet has been created, you can change its name at any time by double-clicking on its tab:
+
+![](http://www.binjr.eu/assets/images/edit-worksheet-name.png)
 
 # Adding series to a worksheet
 

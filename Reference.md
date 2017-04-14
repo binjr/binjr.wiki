@@ -3,8 +3,6 @@
 * [Adding a source](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-source)
 * [Adding a Worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-a-worksheet)
 * [Adding series to a worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-a-worksheet)
-   * [Adding series a new worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-a-new-worksheet)
-   * [Adding series to the current worksheet](https://github.com/fthevenet/binjr/wiki/Reference#adding-series-to-the-current-worksheet)
 * [Working with time-series](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
    * [Navigating the chart](https://github.com/fthevenet/binjr/wiki/Reference#navigating-the-chart)
    * [Time-series order and appearance](https://github.com/fthevenet/binjr/wiki/Reference#working-with-time-series)
@@ -89,19 +87,19 @@ When creating a new worksheet, you’ll be prompted to specify:
 -   The time zone for the time (e.g. X) axis
 -   The initial time interval of the series
 
+
 # Adding series to a worksheet
 
-Adding series a new worksheet
------------------------------
+Once one or more sources have been added, navigate to the indicator you want to add to a worksheet using the tree.
+Right-click on the one you want to add and a context menu appears:
 
-Adding series to the current worksheet
---------------------------------------
+![](http://www.binjr.eu/assets/images/add-source-to-new-worksheet.png)
+
+Note that in this case, the properties of the new worksheet are pre-populated with info retrieved from the source, if present:
+
+![](http://www.binjr.eu/assets/images/new-worksheet-dialog.png)
 
 # Working with time-series
-## Editing the worksheet’s name
-Double-click on a worksheet’s tab to edit it name:
-
-![](http://www.binjr.eu/assets/images/edit-worksheet-name.png)
 
 ## Navigating the chart
 ### Scaling the Y axis

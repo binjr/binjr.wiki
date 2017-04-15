@@ -21,7 +21,7 @@ Click the icon again to hide the label and collapse the menu bar.
 
 # Adding a source
 
-A “source” is link to the data provider for the time-series you’ll be
+A “source” is a link to the data provider for the time-series you’ll be
 manipulating with binjr.
 
 To add a new source to a workspace, use the menu bar to navigate to

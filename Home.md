@@ -4,9 +4,7 @@
 
 It is a client application, packaged as a single executable JAR file and has no other requirement than a compatible Java Runtime Environment.
 
-Its focus is on enabling end users to constitute their own custom sets of views for the data exposed by various sources, generally in ways that are not proposed by the front-ends these sources might already propose. 
-
-As such, *binjr* aims to become a valuable tool in forensic analysis when working with data sources that do not provide such flexible visualization natively.
+This is the place where you'll find help and documentation on running and using _binjr_.
 
 The following help topics are available:
 
@@ -14,5 +12,5 @@ The following help topics are available:
 
 ## [Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
 
-# [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
+## [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
 

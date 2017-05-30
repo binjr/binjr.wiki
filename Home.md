@@ -8,9 +8,10 @@ This is the place where you'll find help and documentation on running and using 
 
 The following help topics are available:
 
-## [Getting started](https://github.com/fthevenet/binjr/wiki/getting-started)
+[Getting started](https://github.com/fthevenet/binjr/wiki/getting-started)
 
-## [Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
+[Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
 
-## [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
+[Authentication Troubleshooting](https://github.com/fthevenet/binjr/wiki/Authentication-Troubleshooting)
 
+[Reference](https://github.com/fthevenet/binjr/wiki/Reference)

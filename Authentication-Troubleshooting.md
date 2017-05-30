@@ -11,7 +11,7 @@
     *   Make sure the information in krb5.ini/krb5.conf is correct.
         To override the default location for the krb5 configuration file, use:
 
-        `    -Djava.security.auth.login.config=[PathTo]/krb5.conf`
+        `    -Djava.security.krb5.conf=[PathTo]/krb5.conf`
 
         Refer to http://web.mit.edu/kerberos/krb5-1.4/krb5-1.4.1/doc/krb5-admin/krb5.conf.html for reference on how to configure Kerberos 5.
 

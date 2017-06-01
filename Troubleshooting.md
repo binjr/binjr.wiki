@@ -1,3 +1,19 @@
+# JavaFX issues
+
+binjr relies on JavaFX for its user interface if is not present, it will fail to start and only provided the vague error message: 
+
+  `    Could not find or load main class eu.fthevenet.binjr.Main`.
+
+As of version 8, JavaFX is distributed by default in Oracle's JRE on all supported platforms. Unfortunately, it is not the case with the OpenJDK runtime environement provided by most Linux distributions.
+
+In this case, you can either:
+
+* Install the Oracle JRE for your platform.
+* Build or installed a prebuilt package for OpenJFX.
+  For instance, if you're running Ubuntu 16.04, OpenJFX can be installed via:
+
+  `    sudo apt-get install openjfx`
+
 # SSL/TLS and Certificates issues
 
 *  If a certificate validation fails because a root CA certificate cannot be found in the certification path, you may need to import it into the JVM's trusted CA store (of course, ___only do that if you trust that CA___) :

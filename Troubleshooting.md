@@ -32,7 +32,7 @@ In this case, you can either:
 
         `    -Djava.security.krb5.conf=[PathTo]/krb5.conf`
 
-        Refer to http://web.mit.edu/kerberos/krb5-1.4/krb5-1.4.1/doc/krb5-admin/krb5.conf.html for reference on how to configure Kerberos 5.
+  Refer to http://web.mit.edu/kerberos/krb5-1.4/krb5-1.4.1/doc/krb5-admin/krb5.conf.html for reference on how to configure Kerberos.
 
 * If you need to override the JAAS login configuration, use the following propoerty to target the new config file:
         

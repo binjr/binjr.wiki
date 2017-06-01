@@ -25,3 +25,7 @@
 * If configuration is correct and a TGT (Ticket granting Ticket) is present in Kerberos credential cache but Single Sign On still fails (e.g. you are prompted with request for credentials), you may need to refresh the cache's ticket using `kinit`.
  If you're facing that issue under Windows, you may want to clear Java's specific ticket cache if it exists (by default `%USERPROFILE%\krb5cc_[username]`) to ensure TGT is retrieve from the LSA (Local Security Authority) instead.
 
+* If authentication still fails, including after you've provided a set a valid credentials and you're sure the configuration is correct, it might be because you're current JVM is not capable of handling the encryption type requested by the KDC. 
+  
+  In this case you may need to install the JCE (Java Cryptographic Extensions) ) Unlimited Strength Jurisdiction Policy Files from your JVM's vendor.
+

@@ -4,7 +4,7 @@
 
 [Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
 
-[Authentication Troubleshooting](https://github.com/fthevenet/binjr/wiki/Authentication-Troubleshooting)
+[Troubleshooting](https://github.com/fthevenet/binjr/wiki/Troubleshooting)
 
 [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
 * [Landing screen](https://github.com/fthevenet/binjr/wiki/Reference#landing-screen)

@@ -1,6 +1,6 @@
 # SSL/TLS and Certificates issues
 
-*  If a certificate validation fails because a root CA certificate cannot be found in the certification path, you may need to import it into the JVM's trusted CA store (Of course, ___do that only if you trust that CA___) :
+*  If a certificate validation fails because a root CA certificate cannot be found in the certification path, you may need to import it into the JVM's trusted CA store (of course, ___only do that if you trust that CA___) :
 
     `    keytool -importcert -alias startssl -keystore $JAVA_HOME/jre/lib/security/cacerts -storepass changeit -file [myCaCert.der]`
 

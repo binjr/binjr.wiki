@@ -33,7 +33,7 @@ If a certificate validation fails because a root CA certificate cannot be found 
 
   `-Djava.security.krb5.conf=[PathTo]/krb5.conf`
 
-  Refer to http://web.mit.edu/kerberos/krb5-1.4/krb5-1.4.1/doc/krb5-admin/krb5.conf.html for reference on how to configure Kerberos.
+  Refer to http://web.mit.edu/kerberos/krb5-1.4/krb5-1.4.1/doc/krb5-admin/krb5.conf.html for more info on how to configure Kerberos.
 
 * If you need to override the JAAS login configuration, use the following propoerty to target the new config file:
         
@@ -43,7 +43,14 @@ If a certificate validation fails because a root CA certificate cannot be found 
 
   If you're facing that issue under Windows, you may want to clear Java's specific ticket cache if it exists (by default `%USERPROFILE%\krb5cc_[username]`) to ensure TGT is retrieve from the LSA (Local Security Authority) instead.
 
+* If running on Windows, you will likely need to modify the following registry key to allow the app to establish a session using the TGT recovered from the LSA (Reference: http://web.mit.edu/kerberos/kfw-3.2/kfw-3.2/relnotes.html#mslsa):
+```
+  HKLM\SYSTEM\CurrentControlSet\Control\Lsa\Kerberos\Parameters
+
+  AllowTGTSessionKey = 0x01 (DWORD)
+```
+
 * If authentication still fails, including after you've provided a set a valid credentials and you're sure the configuration is correct, it might be because you're current JVM is not capable of handling the encryption type requested by the KDC. 
   
-  In this case you may need to install the JCE (Java Cryptographic Extensions) ) Unlimited Strength Jurisdiction Policy Files from your JVM's vendor.
+  In this case you may need to install the JCE (Java Cryptographic Extensions) Unlimited Strength Jurisdiction Policy Files from your JVM's vendor.
 

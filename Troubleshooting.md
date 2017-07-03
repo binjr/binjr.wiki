@@ -50,6 +50,10 @@ If a certificate validation fails because a root CA certificate cannot be found 
   AllowTGTSessionKey = 0x01 (DWORD)
 ```
 
+* Again, if your binjr running on Windows and it fails to authenticate using the TGT retreived from the Local Security Authority (LSA), but you *can* log if entering the same set of credentials when prompted, check whether the account you're using belong the *Local Administrator" group.
+
+  If it is the case, you may need to run the application with elevated UAC privileges to allow proper operation of Single Sign On, as Microsoft introduced further restriction on accessing the LSA'sticket cache for members of that group in Windows Vista and later (Reference: http://web.mit.edu/kerberos/kfw-3.2/kfw-3.2/relnotes.html#mslsa).
+
 * If authentication still fails, including after you've provided a set a valid credentials and you're sure the configuration is correct, it might be because you're current JVM is not capable of handling the encryption type requested by the KDC. 
   
   In this case you may need to install the JCE (Java Cryptographic Extensions) Unlimited Strength Jurisdiction Policy Files from your JVM's vendor.

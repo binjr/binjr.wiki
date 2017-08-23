@@ -4,7 +4,7 @@ binjr relies on JavaFX for its user interface if is not present, it will fail to
 
     Could not find or load main class eu.fthevenet.binjr.Main
 
-As of version 8, JavaFX is distributed by default in Oracle's JRE on all supported platforms. Unfortunately, it is not the case with the OpenJDK runtime environement provided by most Linux distributions.
+As of version 8, JavaFX is distributed by default in Oracle's JRE on all supported platforms. Unfortunately, it is not the case with the OpenJDK runtime environment provided with most Linux distributions.
 
 In this case, you can either:
 

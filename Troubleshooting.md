@@ -13,6 +13,16 @@ For instance, if you're running Ubuntu 16.04, OpenJFX can be installed via:
 
     sudo apt-get install openjfx
 
+# Java 9 issues
+
+The compiled versions of binjr found on the [Release](https://github.com/fthevenet/binjr/releases) page, both JAR and native bundles, are built against Java 8 and are *not* compatible with Java 9.
+
+In order to successfully run binjr under a Java 9 Runtime Environment, you'll need to checkout and build the [java9](https://github.com/fthevenet/binjr/tree/java9) branch.
+
+Also, because JAXB, alongside the rest of the J2EE modules, is no longer implicitly declared in the JRE's classpath,  it is necessary to explicitly add the java.xml.bind module as a VM option:
+
+    java --add-modules java.xml.bind -jar binjr.jar
+
 # SSL/TLS and Certificates issues
 
 If a certificate validation fails because a root CA certificate cannot be found in the certification path, you may need to import it into the JVM's trusted CA store (of course, ___only do that if you trust that CA___) :

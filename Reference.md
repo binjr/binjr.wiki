@@ -92,12 +92,13 @@ Once a worksheet has been created, you can change its name at any time by double
 
 # Adding series to a worksheet
 
-Once one or more sources have been added, navigate to the indicator you want to add to a worksheet using the tree.
-Right-click on the one you want to add and a context menu appears:
+Once one or more sources have been added, navigate to the indicator you want to add to a worksheet using the tree, and drop it onto a worksheet to start display.
+
+Alternatively, you can right-click on the one you want to add and a context menu appears:
 
 ![](http://www.binjr.eu/assets/images/add-source-to-new-worksheet.png)
 
-Note that in this case, the properties of the new worksheet are pre-populated with info retrieved from the source, if present:
+Dropping indicators onto the empty worksheet area or on the tab area to prompts the creation of a new worksheet pre-populated with info retrieved from the source, if present:
 
 ![](http://www.binjr.eu/assets/images/new-worksheet-dialog.png)
 

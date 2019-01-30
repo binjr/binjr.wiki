@@ -1,5 +1,10 @@
 # JavaFX issues
 
+> The following only applies for versions of binjr prior to v2.0.0, built against Java 8. 
+> 
+> Starting with version 2.0.0, binjr only runs with Java 11 and ***will not run on previous version of Java***  
+> With this release, JavaFX no longer needs to be explicitly added to your JRE as it handled as any other dependencies
+
 binjr relies on JavaFX for its user interface if is not present, it will fail to start.
 
 As of version 8, JavaFX is distributed by default in Oracle's JRE on all supported platforms. Unfortunately, it is not the case with the OpenJDK runtime environment provided with most Linux distributions.
@@ -12,16 +17,6 @@ In this case, you can either:
 For instance, if you're running Ubuntu 16.04, OpenJFX can be installed via:
 
     sudo apt-get install openjfx
-
-# Java 9 issues
-
-The compiled versions of binjr found on the [Release](https://github.com/fthevenet/binjr/releases) page, both JAR and native bundles, are built against Java 8 and are *not* compatible with Java 9.
-
-In order to successfully run binjr under a Java 9 Runtime Environment, you'll need to checkout and build the [java9](https://github.com/fthevenet/binjr/tree/java9) branch.
-
-Also, because JAXB, alongside the rest of the J2EE modules, is no longer implicitly declared in the JRE's classpath,  it is necessary to explicitly add the java.xml.bind module as a VM option:
-
-    java --add-modules java.xml.bind -jar binjr.jar
 
 # SSL/TLS and Certificates issues
 

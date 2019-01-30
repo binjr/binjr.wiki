@@ -1,1 +1,5 @@
-For the time being, the only source with significant support is [JRDS, a monitoring application written in Java](http://jrds.fr), but the project aims to quickly offer an API flexible enough to allow the rapid development of data adapters for any systems capable of exporting time series data.
+***binjr*** can consume time series data provided by the following data sources:
+
+* [JRDS](http://jrds.fr): A performance monitoring application written in Java.
+* Round-Robin Database (RRD) files, produced by [RRDtool](https://oss.oetiker.ch/rrdtool/) and [RRD4J](https://github.com/rrd4j/rrd4j).
+* Comma Separated Values (CSV) files.

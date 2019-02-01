@@ -2,8 +2,8 @@
 ***
 [Getting started](https://github.com/fthevenet/binjr/wiki/getting-started)
 * [Download an application bundle](https://github.com/binjr/binjr/wiki/getting-started#1-download-an-application-bundle)
-*[Launch via Apache Maven](https://github.com/binjr/binjr/wiki/getting-started#2-launch-the-latest-version-via-apache-maven)
-*[Build from source](https://github.com/binjr/binjr/wiki/getting-started#3-build-from-source)
+* [Launch via Apache Maven](https://github.com/binjr/binjr/wiki/getting-started#2-launch-the-latest-version-via-apache-maven)
+* [Build from source](https://github.com/binjr/binjr/wiki/getting-started#3-build-from-source)
 
 [Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
 

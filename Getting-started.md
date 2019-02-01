@@ -1,5 +1,3 @@
-## Getting started
-
 There are several ways to get up and running with ***binjr***:
 
 ### Download an application bundle

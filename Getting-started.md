@@ -1,4 +1,4 @@
-### 1 .Download an application bundle
+### Download an application bundle
 
 The simplest way to start using ***binjr*** is to download an application bundle from the [release page](https://github.com/binjr/binjr/releases/latest).  
 
@@ -8,7 +8,7 @@ They are less than 45 MB in size and there is one for each of the supported plat
 
 Simply download the one for your system, unpack it and run `binjr` to start!
 
-### 2. Launch the latest version via Apache Maven
+### Launch the latest version via Apache Maven
  
 Alternatively, if your environment is properly set up to run Java 11 and Apache Maven, you can start ***binjr*** simply by running the following command line:
 
@@ -43,7 +43,7 @@ run the application.
 > **NB:** In order to run ***binjr*** that way, you not only need to have Apache Maven installed on your 
 > machine but also need your JAVA_HOME environment variable to point at a copy of a __Java runtime version 11 or later__.
 
-### 3. Build from source
+### Build from source
 
 You can also build or run the application from the source code using the included Gradle wrapper.  
 Simply clone the [repo from Github](https://github.com/binjr/binjr/) and run:

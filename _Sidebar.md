@@ -8,6 +8,9 @@
 [Supported sources](https://github.com/fthevenet/binjr/wiki/Supported-sources)
 
 [Troubleshooting](https://github.com/fthevenet/binjr/wiki/Troubleshooting)
+* [JavaFX issues](https://github.com/binjr/binjr/wiki/Troubleshooting#javafx-issues)
+* [SSL/TLS and Certificates issues](https://github.com/binjr/binjr/wiki/Troubleshooting#ssltls-and-certificates-issues)
+* [Kerberos authentication issues](https://github.com/binjr/binjr/wiki/Troubleshooting#kerberos-authentication-issues)
 
 [Reference](https://github.com/fthevenet/binjr/wiki/Reference)
 * [Landing screen](https://github.com/fthevenet/binjr/wiki/Reference#landing-screen)
